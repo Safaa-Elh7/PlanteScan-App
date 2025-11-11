@@ -1,0 +1,28 @@
+name: agroscan_app
+description: "Détection de maladies des plantes 🌿"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.1.1
+  file_picker: ^8.1.2
+  tflite_flutter: ^0.12.1
+  path_provider: ^2.1.4
+  image: ^4.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/agroscan_model.tflite
+    - assets/labels.txt
