@@ -46,3 +46,4 @@ app.*.map.json
 macos/libtensorflowlite_c-mac.dylib
 macos/Flutter/ephemeral/
 build/
+macos/libtensorflowlite_c-mac.dylib
